@@ -1,36 +1,67 @@
+
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Une surprise pour toi</title>
+<html lang="fr"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pour mon bb ❤️</title>
 <style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ffe6f0,#fff5e6);font-family:Georgia,serif;padding:20px;box-sizing:border-box}
-.lettre{background:white;max-width:500px;width:100%;padding:40px 30px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,0.15);text-align:center}
-h1{color:#e75480}
-p{color:#444;line-height:1.7;font-size:18px}
-button{background:#e75480;color:white;border:none;padding:14px 28px;border-radius:30px;font-size:16px;cursor:pointer}
-#message{display:none;margin-top:25px}
-</style>
-</head>
-<body>
-<div class="lettre">
-<h1>💌 Une surprise pour toi</h1>
-<p>J'ai quelque chose à te dire...</p>
-<button onclick="document.getElementById('message').style.display='block'">Clique ici</button>
-<div id="message">
-<p>mon bb ❤️💍
-Mon bb,
-Je ne sais même pas par où commencer, tellement j'ai de belles choses à te dire. Depuis que tu es entrée dans ma vie, tu as pris une place particulière dans mon cœur. Tu es cette personne qui peut illuminer mes journées avec un simple message, un sourire ou quelques mots.
-Je veux que tu saches une chose : tu n'as pas besoin d'être parfaite pour être spéciale à mes yeux. C'est ta façon d'être, tes petits défauts, tes qualités, ton sourire et même tes petites folies qui te rendent unique.
-Je ne te promets pas une histoire sans difficultés, mais je te promets de faire de mon mieux pour construire quelque chose de beau avec toi. Je veux être celui qui te fait sourire quand ta journée est difficile, celui qui t'écoute quand tu as besoin de parler et celui qui te rappelle combien tu es précieuse.
-Mon bb, si je pouvais te donner une seule chose dans ce monde, ce serait la possibilité de te voir à travers mes yeux, juste pour que tu comprennes à quel point tu es magnifique à mes yeux.
-Je ne cherche pas mille personnes, je veux simplement prendre soin de ce que nous avons et profiter de chaque instant avec toi.
-Tu es mon petit bonheur, ma belle histoire et une personne que je ne veux pas considérer comme acquise. ❤️
-Avec toute ma tendresse,
-Ton amoureux. ❤️</p>
-<p>❤️</p>
+body{margin:0;background:radial-gradient(#0b1e4b,#01030f);color:#fff;font-family:Georgia;text-align:center;min-height:100vh}
+.star{position:fixed;color:#fff;animation:b 2s infinite alternate}
+@keyframes b{from{opacity:.2}to{opacity:1}}
+.page{display:none;min-height:100vh;padding:35px 20px;box-sizing:border-box;flex-direction:column;align-items:center;justify-content:center}
+.on{display:flex}
+.gold{color:#f3d9a4}.year{font-size:75px;color:#ffe9b8;text-shadow:0 0 25px gold;letter-spacing:5px}
+button{background:linear-gradient(#ffe9b8,#e8c476);border:0;border-radius:30px;padding:16px 30px;font-size:18px;font-family:Georgia;margin-top:30px}
+input{margin-top:30px;padding:16px;border-radius:30px;border:1px solid #fff;background:#0008;color:#fff;text-align:center;font-size:18px;width:85%}
+.letter{background:#fff6df;color:#2b2118;border-radius:10px;padding:28px 22px;text-align:left;line-height:1.7;max-width:600px}
+.env{font-size:130px;animation:z 1s infinite alternate}
+@keyframes z{from{transform:scale(1)}to{transform:scale(1.08)}}
+video{width:100%;max-width:380px;border-radius:20px}
+</style></head><body>
+<script>for(let i=0;i<120;i++){let s=document.createElement('div');s.className='star';s.textContent='✦';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.fontSize=6+Math.random()*10+'px';document.body.appendChild(s)}</script>
+
+<div id="p1" class="page on">
+<h2 class="gold">Une année s'achève,<br>des amitiés restent. ❤️</h2>
+<p>Une année...<br>Des souvenirs, des délires, des rencontres...</p>
+<div class="year" id="year">2026</div>
+<p>Une nouvelle année commence, mais certaines personnes méritent qu'on prenne un instant pour leur rappeler qu'elles ont compté.</p>
+<button onclick="go('p2')">Découvrir ma surprise ✨</button>
 </div>
+
+<div id="p2" class="page">
+<h1>Avant de continuer...</h1>
+<p>Mets le nom par lequel j'ai l'habitude de t'appeler. 👀</p>
+<input id="name" placeholder="Ton petit surnom ici...">
+<button onclick="check()">Ouvrir ma lettre ❤️</button>
+<p id="err" class="gold" style="display:none">Hmm... ce surnom ne me dit rien. Tu es sûre que c'est comme ça que je t'appelle ? 👀</p>
 </div>
-</body>
-</html>
+
+<div id="p3" class="page"><div class="env">💌</div></div>
+
+<div id="p4" class="page">
+<div class="letter">
+<h2 style="text-align:center">MON BB ❤️💍</h2>
+<p>Je ne sais même pas par où commencer, tellement j'ai de belles choses à te dire. Depuis que tu es entrée dans ma vie, tu as pris une place particulière dans mon cœur. Tu es cette personne qui peut illuminer mes journées avec un simple message, un sourire ou quelques mots.</p>
+<p>Je veux que tu saches une chose : tu n'as pas besoin d'être parfaite pour être spéciale à mes yeux. C'est ta façon d'être, tes petits défauts, tes qualités, ton sourire et même tes petites folies qui te rendent unique.</p>
+<p>Je ne te promets pas une histoire sans difficultés, mais je te promets de faire de mon mieux pour construire quelque chose de beau avec toi. Je veux être celui qui te fait sourire quand ta journée est difficile, celui qui t'écoute quand tu as besoin de parler et celui qui te rappelle combien tu es précieuse.</p>
+<p>Mon bb, si je pouvais te donner une seule chose dans ce monde, ce serait la possibilité de te voir à travers mes yeux, juste pour que tu comprennes à quel point tu es magnifique à mes yeux.</p>
+<p>Je ne cherche pas mille personnes, je veux simplement prendre soin de ce que nous avons et profiter de chaque instant avec toi.</p>
+<p>Tu es mon petit bonheur, ma belle histoire et une personne que je ne veux pas considérer comme acquise. ❤️</p>
+<p>Avec toute ma tendresse,<br>Ton amoureux. ❤️</p>
+</div>
+<button onclick="go('p5');vid.play();piano()">Une dernière surprise 🎥</button>
+</div>
+
+<div id="p5" class="page">
+<h2 class="gold">Pour toi, mon bb ❤️</h2>
+<video id="vid" src="video.mp4" muted loop playsinline></video>
+<p>Regarde comme tu es belle ✨</p>
+</div>
+
+<script>
+setTimeout(()=>year.textContent='✨ 2027 ✨',3000);
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));document.getElementById(id).classList.add('on');scrollTo(0,0)}
+function check(){let v=name.value.toLowerCase().trim();if(v=='mon bb'||v=='bb'){go('p3');setTimeout(()=>go('p4'),2500)}else err.style.display='block'}
+let ctx;
+function note(f){let o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.15,t+.05);g.gain.exponentialRampToValueAtTime(.0001,t+1.8);o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+2)}
+function piano(){if(ctx)return;ctx=new(window.AudioContext||window.webkitAudioContext)();let n=[523,659,784,1047,784,659,587,740,880,1175,880,740],i=0;setInterval(()=>note(n[i++%n.length]),650)}
+.
