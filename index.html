@@ -20,20 +20,20 @@ video{width:100%;max-width:380px;border-radius:20px}
 <script>for(let i=0;i<120;i++){let s=document.createElement('div');s.className='star';s.textContent='✦';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.fontSize=6+Math.random()*10+'px';document.body.appendChild(s)}</script>
 
 <div id="p1" class="page on">
-<h2 class="gold">Une année s'achève,<br>des amitiés restent. ❤️</h2>
-<p>Une année...<br>Des souvenirs, des délires, des rencontres...</p>
-<div class="year" id="year">2026</div><script>setTimeout(()=>{year.style.transition='all .5s';year.style.transform='scale(1.4)';setTimeout(()=>{year.textContent='2027';year.style.transform='scale(1)'},500)},2000)</script>
-<p>Une nouvelle année commence, mais certaines personnes méritent qu'on prenne un instant pour leur rappeler qu'elles ont compté.</p>
-<button onclick="go('p2')">Découvrir ma surprise ✨</button>
-</div>
+< h2  class = "gold" > Une année s'achève, < br > des amitiés restent. ❤️ </ h2 >
+< p > Une année... < br > Des souvenirs, des délires, des rencontres... </ p >
+< div  class = "year"  id = " year" > 2026 </div> <script> setTimeout (()=>{ year.style.transition ='all .5s';year.style.transform='scale(1.4)';setTimeout( ( )=>{year.textContent='2027';year.style.transform='scale(1)'},500)}, 2000 ) </script>
+< p > Une nouvelle année commence, mais certaines personnes méritent qu'on prenne un instant pour leur rappeler qu'elles ont compté. </p>​​
+< bouton  onclick = " go('p2') " > Découvrir ma surprise ✨ </ bouton >
+</ div >
 
-<div id="p2" class="page">
-<h1>Avant de continuer...</h1>
-<p>Mets le nom par lequel j'ai l'habitude de t'appeler. 👀</p>
-<input id="name" placeholder="Ton petit surnom ici...">
-<button onclick="check()">Ouvrir ma lettre ❤️</button>
-<p id="err" class="gold" style="display:none">Hmm... ce surnom ne me dit rien. Tu es sûre que c'est comme ça que je t'appelle ? 👀</p>
-</div>
+< div  id = "p2"  class = "page" >
+< h1 > Avant de continuer... </ h1 >
+< p > Mets le nom par lequel j'ai l'habitude de t'appeler. 👀 </p>​​
+< input  id = "name"  placeholder = "Ton petit surnom ici..." >
+< bouton  onclick = " check() " > Ouvrir ma lettre ❤️ </ bouton >
+< p  id = "err"  class = "gold"  style = " display:none " > Hmm... ce surnom ne me dit rien. Tu es sûr que c'est comme ça que je t'appelle ? 👀 </p>​​
+</ div >
 
 <div id="p3" class="page"><div class="env">💌</div></div>
 
@@ -67,3 +67,4 @@ function piano(){if(ctx)return;ctx=new(window.AudioContext||window.webkitAudioCo
 </script><style>button{position:relative;z-index:99999}</style></body></html><script>let y=document.getElementById('year');y.style.position='relative';for(let i=0;i<14;i++){let b=document.createElement('span');b.textContent='🐝';b.style.cssText='position:absolute;left:'+(58+Math.random()*14)+'%;top:'+(Math.random()*50)+'%;font-size:26px;transition:all 1.4s;z-index:99';y.appendChild(b);setTimeout(()=>{b.style.transform='translate('+(Math.random()*300-150)+'px,-220px)';b.style.opacity='0'},2600);setTimeout(()=>b.remove(),4200)}</script>
 <script>function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));document.getElementById(id).classList.add('on');window.scrollTo(0,0)}let y=document.getElementById('year');y.style.position='relative';for(let i=0;i<14;i++){let b=document.createElement('span');b.textContent='🐝';b.style.cssText='position:absolute;left:'+(58+Math.random()*14)+'%;top:'+(Math.random()*50)+'%;font-size:26px;transition:all 1.4s;z-index:99';y.appendChild(b);setTimeout(()=>{b.style.transform='translate('+(Math.random()*300-150)+'px,-220px)';b.style.opacity='0'},2600);setTimeout(()=>b.remove(),4200)}</script>
 <script>document.querySelectorAll('button').forEach(b=>{if(b.textContent.includes('lettre'))b.textContent='Ouvrir ta lettre, Malichou 💌'})</script>
+<script>document.querySelectorAll('button').forEach(b=>{if(b.textContent.includes('Malichou'))b.onclick=()=>{let p=[...document.querySelectorAll('.page')];let t=p.find(x=>!x.contains(b)&&x.textContent.includes('Malichou'))||p[p.length-1];p.forEach(x=>x.classList.remove('on'));t.classList.add('on');window.scrollTo(0,0)}})</script>
