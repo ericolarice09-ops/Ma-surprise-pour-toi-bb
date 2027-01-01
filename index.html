@@ -5,7 +5,7 @@
 <title>Pour mon bb ❤️</title>
 <style>
 body{margin:0;background:radial-gradient(#0b1e4b,#01030f);color:#fff;font-family:Georgia;text-align:center;min-height:100vh}
-.star{position:fixed;color:#fff;animation:b 2s infinite alternate}
+.star{position:fixed;pointer-events:none;color:#fff;animation:b 2s infinite alternate}
 @keyframes b{from{opacity:.2}to{opacity:1}}
 .page{display:none;min-height:100vh;padding:35px 20px;box-sizing:border-box;flex-direction:column;align-items:center;justify-content:center}
 .on{display:flex}
@@ -22,7 +22,7 @@ video{width:100%;max-width:380px;border-radius:20px}
 <div id="p1" class="page on">
 <h2 class="gold">Une année s'achève,<br>des amitiés restent. ❤️</h2>
 <p>Une année...<br>Des souvenirs, des délires, des rencontres...</p>
-<div class="year" id="year">2026</div>
+<div class="year" id="year">2026</div><script>setTimeout(()=>{year.style.transition='all .5s';year.style.transform='scale(1.4)';setTimeout(()=>{year.textContent='2027';year.style.transform='scale(1)'},500)},2000)</script>
 <p>Une nouvelle année commence, mais certaines personnes méritent qu'on prenne un instant pour leur rappeler qu'elles ont compté.</p>
 <button onclick="go('p2')">Découvrir ma surprise ✨</button>
 </div>
